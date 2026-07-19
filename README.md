@@ -66,8 +66,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/a
 This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 Here is a look at the live deployed application:
 
-![Screenshot 1](./Screenshots/Screenshot%2026-07-19%232110.png)
-![Screenshot 2](./Screenshots/Screenshot%2026-07-19%232121.png)
+![Task Tracker Dashboard](./Screenshots/Screenshot%202026-07-19%20232110.png)
+![Task Tracker Features](./Screenshots/Screenshot%202026-07-19%20232121.png)
 
 
 ### `npm run build` fails to minify
